@@ -1,0 +1,6 @@
+domain:cafe.github.com
+domain:collector.github.com
+full:copilot-telemetry-service.githubusercontent.com
+full:copilot-telemetry.githubusercontent.com
+full:firebaselogging-pa.googleapis.com
+full:firebaselogging.googleapis.com
